@@ -24,7 +24,7 @@ This project is a comprehensive movie data analysis tool that fetches movie data
 1. Clone the repository:
    ```bash
    git clone <repository-url>
-   cd project-1
+   cd Movie-Data-Analysis
    ```
 
 2. Create and activate a virtual environment:
